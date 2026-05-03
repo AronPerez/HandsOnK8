@@ -6,7 +6,7 @@
     "dependencies": {
       "nats" : "1.4.9",
       "restify" : "8.5.1",
-      "uuid" : "8.2.0"
+      "uuid" : "14.0.0"
     }
 }
   
