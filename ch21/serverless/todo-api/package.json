@@ -10,7 +10,7 @@
   "author": "kiamol",
   "dependencies": {
     "nats": "1.4.9",
-    "uuid": "8.2.0"
+    "uuid": "14.0.0"
   },
   "devDependencies": {
     "serverless-kubeless": "0.10.0"
